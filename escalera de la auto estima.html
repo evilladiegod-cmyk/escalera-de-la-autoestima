@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crecimiento Personal - Universidad de Cartagena</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg: #f4f7f6;
+            --white: #ffffff;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--bg); margin: 0; display: flex; }
+        
+        /* Sidebar Navigation */
+        .sidebar { width: 300px; background: var(--primary); height: 100vh; color: white; padding: 20px; position: fixed; }
+        .sidebar h2 { font-size: 1.2rem; border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+        .nav-item { padding: 15px; cursor: pointer; transition: 0.3s; border-radius: 5px; margin-bottom: 5px; list-style: none; }
+        .nav-item:hover { background: rgba(52, 152, 219, 0.3); }
+        .active { background: var(--accent) !important; }
+
+        /* Main Content */
+        .main { margin-left: 340px; padding: 40px; max-width: 800px; }
+        .card { background: var(--white); padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); min-height: 400px; display: none; }
+        .card.active-card { display: block; animation: fadeIn 0.5s; }
+        
+        h1 { color: var(--primary); margin-top: 0; }
+        blockquote { font-style: italic; color: #7f8c8d; border-left: 5px solid var(--accent); padding-left: 15px; margin: 20px 0; }
+        .btn-next { background: var(--accent); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; float: right; }
+        
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2><i class="fas fa-graduation-cap"></i> Desarrollo Personal</h2>
+    <ul id="menu">
+        <li class="nav-item active" onclick="showTab(0)">1. Crecimiento Personal</li>
+        <li class="nav-item" onclick="showTab(1)">2. Autoconocimiento</li>
+        <li class="nav-item" onclick="showTab(2)">3. Autoconcepto</li>
+        <li class="nav-item" onclick="showTab(3)">4. Autoevaluación</li>
+        <li class="nav-item" onclick="showTab(4)">5. Autoaceptación</li>
+        <li class="nav-item" onclick="showTab(5)">6. Autorrespeto</li>
+        <li class="nav-item" onclick="showTab(6)">7. Autoestima Final</li>
+    </ul>
+</div>
+
+<div class="main">
+    <div class="card active-card">
+        <h1>Crecimiento Personal</h1>
+        <p>El hombre tiene la posibilidad de decidir lo que para él es significativo y escoger su propio camino[cite: 4]. Es el único ser con el privilegio de la conciencia para transformar su vida[cite: 5, 6].</p>
+        <blockquote>"Lo que llega a ser lo tiene que ser por sí mismo"[cite: 4].</blockquote>
+        <button class="btn-next" onclick="showTab(1)">Siguiente paso <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="card">
+        <h1>1. Autoconocimiento</h1>
+        <p>Consiste en reconocer las partes que componen el yo: habilidades, limitaciones, necesidades y sentimientos[cite: 12].</p>
+        <blockquote>"Conócete a ti mismo" – Platón[cite: 11].</blockquote>
+        <p>Al conocer estos elementos entrelazados, el individuo logra una personalidad fuerte y unificada[cite: 15].</p>
+        <button class="btn-next" onclick="showTab(2)">Subir escalón <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="card">
+        <h1>2. Autoconcepto</h1>
+        <p>Es lo que el individuo cree de sí mismo, basado en su historia personal y lo que sabe de sí[cite: 22].</p>
+        <blockquote>"Dale a un hombre una auto imagen pobre y acabará siendo un siervo" – R. Schuller[cite: 21].</blockquote>
+        <p>Si alguien se cree apto, actuará como tal; si se cree tonto, actuará como tonto[cite: 24].</p>
+        <button class="btn-next" onclick="showTab(3)">Subir escalón <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="card">
+        <h1>3. Autoevaluación</h1>
+        <p>Capacidad interna de evaluar si los actos y fenómenos cotidianos nos satisfacen o nos enriquecen[cite: 26, 27].</p>
+        <blockquote>"El darse cuenta de uno mismo es la llave para cambiar y creer" – Dr. Elkins[cite: 28, 29].</blockquote>
+        <button class="btn-next" onclick="showTab(4)">Subir escalón <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="card">
+        <h1>4. Autoaceptación</h1>
+        <p>Reconocimiento de uno mismo como sujeto de cualidades y limitaciones[cite: 34]. No es conformismo, sino admitir la realidad para superar lo que se debe cambiar[cite: 34, 35].</p>
+        <blockquote>"La confianza en sí mismo es requisito para las grandes conquistas" – S. Johnson[cite: 33].</blockquote>
+        <button class="btn-next" onclick="showTab(5)">Subir escalón <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="card">
+        <h1>5. Autorrespeto</h1>
+        <p>Ser consecuentes con nuestros valores y manejar las emociones sin culparse ni hacerse daño[cite: 38, 39].</p>
+        <p>Implica coherencia entre la conducta y las necesidades propias, respetando la integridad ajena[cite: 40].</p>
+        <button class="btn-next" onclick="showTab(6)">Llegar a la cima <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="card">
+        <h1>Autoestima: La Cima</h1>
+        <p>Es la valoración final basada en la autoimagen[cite: 46]. Es un proceso aprendido que puede ser modificado y reaprendido[cite: 17].</p>
+        <p><strong>Clave:</strong> No vivir en el pasado, pues es la barrera principal para la reconstrucción personal[cite: 19].</p>
+        <button class="btn-next" onclick="showTab(0)">Reiniciar camino <i class="fas fa-sync"></i></button>
+    </div>
+</div>
+
+<script>
+    function showTab(index) {
+        // Update menu
+        const items = document.querySelectorAll('.nav-item');
+        items.forEach(item => item.classList.remove('active'));
+        items[index].classList.add('active');
+
+        // Update cards
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => card.classList.remove('active-card'));
+        cards[index].classList.add('active-card');
+    }
+</script>
+
+</body>
+</html>
